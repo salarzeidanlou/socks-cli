@@ -4,6 +4,8 @@ All notable changes to this project will be documented here. The format follows 
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-08-12
+
 ### Added
 
 - Public repository documentation, contribution guidance, security policy, and GitHub templates.
@@ -23,3 +25,4 @@ All notable changes to this project will be documented here. The format follows 
 - `journalctl`, `useradd`, and `userdel` failures now include captured command errors.
 
 [Unreleased]: https://github.com/salarzeidanlou/socks-cli/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/salarzeidanlou/socks-cli/releases/tag/v0.1.0
