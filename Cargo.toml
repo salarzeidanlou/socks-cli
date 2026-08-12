@@ -1,0 +1,21 @@
+[package]
+name = "socks-cli"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+authors = ["Salar Zeidanlou"]
+description = "A terminal UI for safely managing Dante SOCKS5 proxy users and services"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/salarzeidanlou/socks-cli"
+homepage = "https://github.com/salarzeidanlou/socks-cli"
+keywords = ["dante", "socks5", "proxy", "tui", "linux"]
+categories = ["command-line-utilities", "network-programming"]
+
+[[bin]]
+name = "socks-cli"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1.0"
+ratatui = { version = "0.30", default-features = false, features = ["crossterm"] }
